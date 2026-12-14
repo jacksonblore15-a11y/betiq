@@ -1,34 +1,24 @@
-# BETIQ
+# BETIQ V2
 
-A premium black-and-gold sports betting analysis workspace for football and NBA.
+A premium dark sports-betting research and tracking workspace built with Next.js 14 and React 18.
 
-## Included in this starter
-- Responsive dashboard and navigation
-- Value calculator (cash and free-bet EV)
-- Accumulator odds/probability baseline
-- Bet-builder joint probability calculator
-- Session-local bet tracker and CSV export
-- Structured research prompt launcher
+## Features
+- Responsive desktop and mobile shell with six work areas.
+- Overview dashboard and discipline-first workflow.
+- Match-centre UI with clearly labelled illustrative examples (not live fixtures).
+- Manual value calculator: implied probability, fair odds, edge and expected value.
+- Selection tracker with pending/won/lost/void settlement.
+- Browser-local persistence via localStorage and CSV export.
+- Performance metrics: net P/L, hit rate, ROI and sample size.
 
 ## Run locally
-Install Node.js 20 or newer, then in this folder run:
-
 ```bash
 npm install
 npm run dev
 ```
 
-Open http://localhost:3000.
-
-## Free launch path
-1. Create a free GitHub account and repository.
-2. Upload this project (excluding `node_modules` and `.next`).
-3. Import the repository into Vercel.
-4. Deploy with the default Next.js settings.
-
-Free-tier availability and limits can change. A custom domain, live sports data, odds feeds and OpenAI API usage may cost money.
+## Deploy
+Import the repository into Vercel. Framework: Next.js. Root directory: `./`. Build command: `npm run build`.
 
 ## Important limitations
-This is a frontend starter, not a live betting data service. No bookmaker accounts, odds feeds, injury feeds, automatic settlements, cloud database or bet placement are connected. The tracker currently lives in browser memory and resets on refresh. The research button opens ChatGPT with a research prompt; it does not fetch data itself.
-
-All probability estimates are user-entered. Positive EV is not proof of a real edge. Accumulator multiplication assumes independence and is not reliable for correlated selections.
+This version does not connect to live sports fixtures, bookmaker odds, injuries, lineups, external AI models, accounts or a cloud database. Match cards are illustrative UI examples. Tracker data is stored only in the current browser and can be cleared with browser storage; export CSV for a backup. Do not treat a user-entered probability as a verified model output.
